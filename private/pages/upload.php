@@ -342,6 +342,7 @@ if (
             "Found this",
             "my fyp",
             "I do not own",
+            "I own nothing",
             "://youtube.com",
             "://www.youtube.com",
             "://youtu.be"
