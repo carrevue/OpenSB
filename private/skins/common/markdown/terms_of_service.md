@@ -1,6 +1,6 @@
 # Terms of Service
 
-Last updated on May 31st 2026.
+Last updated on December 8th 2026.
 
 <!-- chazizsb start -->
 <!-- fulptube start -->
@@ -22,7 +22,8 @@ However, there is an important exception:
 By creating an account on here, you agree to these terms:
 
 * You must be over the age of 13 years old. This may be different depending on your country.
-    * If you are caught providing a false birthdate in order to have an account while being below the age of 13, you will be permanently banned.
+    * If you are caught providing a false birth-date in order to have an account while being below the age of 13, you will be permanently banned.
+       * This also applies to accounts made using an email/IP address belonging to a school district (K12).
 * You may not evade account bans or IP bans.
 * You must not attempt to spam, automate nor scrape any portions of the website.
 * Your account or your content may be taken down at any time, with or without any notice.
