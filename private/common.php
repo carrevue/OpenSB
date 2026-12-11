@@ -68,6 +68,7 @@ if (!SB_CLI) {
     $blacklisted_user_agents = [
         '/python-requests/i',
         '/curl/i',
+        '/ExaSearchBot/i', // "Rate-limited per site to avoid putting load on your servers." my ass. -chaziz 12/11/2026
     ];
 
     $user_agent = $_SERVER['HTTP_USER_AGENT'] ?? '';
